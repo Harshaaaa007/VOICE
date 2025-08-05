@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-Pharmacy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #eee; padding: 10px; text-align: center; }
+    th { background: #f4f4f4; }
+    button.book-btn { background: #4a148c; color: #fff; border: none; border-radius: 6px; padding: 7px 16px; cursor: pointer; }
+    button.book-btn:hover { background: #311b6b; }
+    #cart { margin-top: 32px; }
+    #cart table { margin-bottom: 0; }
+    #subtotal { font-weight: bold; color: #4a148c; font-size: 1.2em; text-align: right; }
+  </style>
+</head>
+<body>
+  <div class="outer-box">
+    <div class="container">
+      <h1>Online E-Pharmacy</h1>
+      <table id="medicineTable">
+        <thead>
+          <tr>
+            <th>Medicine</th>
+            <th>Type</th>
+            <th>Price (₹)</th>
+            <th>Add</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Medicines will be loaded by JS -->
+        </tbody>
+      </table>
+      <div id="cart">
+        <h2>Your Cart</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Medicine</th>
+              <th>Qty</th>
+              <th>Price (₹)</th>
+              <th>Remove</th>
+            </tr>
+          </thead>
+          <tbody id="cartBody"></tbody>
+        </table>
+        <div id="subtotal">Subtotal: ₹0.00</div>
+      </div>
+      <button onclick="window.location.href='welcome.html'">Back to Home</button>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/pharmacy.js"></script>
+</body>
+</html>

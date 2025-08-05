@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .section-tabs { display: flex; justify-content: center; gap: 18px; margin-bottom: 24px; }
+    .section-tabs button {
+      background: #4a148c; color: #fff; border: none; border-radius: 8px; padding: 8px 22px; cursor: pointer; font-size: 1em;
+    }
+    .section-tabs button.active { background: #fff; color: #4a148c; border: 2px solid #4a148c; }
+    .profile-section { display: none; }
+    .profile-section.active { display: block; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 18px; }
+    th, td { border: 1px solid #eee; padding: 10px; text-align: center; }
+    th { background: #f4f4f4; }
+    #logoutBtn { background: #f44336; color: #fff; border-radius: 8px; padding: 10px 22px; border: none; cursor: pointer; margin: 18px 0 0; }
+    #logoutBtn:hover { background: #e53935; }
+  </style>
+</head>
+<body>
+  <div class="outer-box">
+    <div class="container">
+      <h1>My Profile</h1>
+      <div class="section-tabs">
+        <button id="appointmentsTab" class="active">My Appointments</button>
+        <button id="ordersTab">My Orders</button>
+        <button id="reportsTab">My Reports</button>
+      </div>
+      <div id="appointmentsSection" class="profile-section active">
+        <h2>My Appointments</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th><th>Time</th><th>Doctor</th><th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>2025-05-10</td><td>10:00 AM</td><td>Dr. Asha Mehta</td><td>Confirmed</td></tr>
+            <tr><td>2025-05-15</td><td>02:30 PM</td><td>Dr. Ravi Kumar</td><td>Pending</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="ordersSection" class="profile-section">
+        <h2>My Orders</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th><th>Date</th><th>Items</th><th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>#1001</td><td>2025-04-28</td><td>Paracetamol, Dolo 650</td><td>Delivered</td></tr>
+            <tr><td>#1002</td><td>2025-05-01</td><td>Ibuprofen</td><td>Shipped</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="reportsSection" class="profile-section">
+        <h2>My Reports</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Report</th><th>Date</th><th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Blood Test</td><td>2025-04-20</td><td>Available</td></tr>
+            <tr><td>X-Ray</td><td>2025-04-15</td><td>Available</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

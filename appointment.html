@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Book an Appointment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+    button.book-btn { padding: 6px 12px; background-color: #4CAF50; color: white; border: none; cursor: pointer; }
+    button.book-btn:hover { background-color: #45a049; }
+    @keyframes pulseHighlight {
+      0% { background-color: rgba(76, 175, 80, 0.1); }
+      50% { background-color: rgba(76, 175, 80, 0.3); }
+      100% { background-color: rgba(76, 175, 80, 0.1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="outer-box">
+    <div class="container">
+      <h1>Book an Appointment</h1>
+      <input type="text" id="filterInput" placeholder="Type or say a specialty (e.g., cardiology)">
+      <table id="doctorTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Qualification</th>
+            <th>Experience</th>
+            <th>Specialty</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Dr. Asha Mehta</td><td>MBBS, MD</td><td>12 years</td><td>Cardiology</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Ravi Kumar</td><td>MBBS, MS</td><td>9 years</td><td>Orthopedics</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Priya Shah</td><td>MBBS, DGO</td><td>8 years</td><td>Gynecology</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Sameer Gupta</td><td>MBBS, MD</td><td>10 years</td><td>Pediatrics</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Neha Verma</td><td>MBBS, DM</td><td>15 years</td><td>Neurology</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Karan Bhatia</td><td>MBBS, MS</td><td>7 years</td><td>ENT</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Meena Iyer</td><td>MBBS, MD</td><td>14 years</td><td>Dermatology</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Sanjay Das</td><td>MBBS, DM</td><td>18 years</td><td>Gastroenterology</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Anita Rao</td><td>MBBS, MD</td><td>11 years</td><td>Endocrinology</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Rohit Sengupta</td><td>MBBS, MCh</td><td>20 years</td><td>Urology</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Alka Jain</td><td>MBBS, MD</td><td>6 years</td><td>Psychiatry</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Vikram Joshi</td><td>MBBS, MS</td><td>16 years</td><td>General Surgery</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Nidhi Kapoor</td><td>MBBS, MS</td><td>13 years</td><td>Ophthalmology</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Abhay Sharma</td><td>MBBS, MD</td><td>17 years</td><td>Internal Medicine</td><td><button class="book-btn">Book</button></td></tr>
+          <tr><td>Dr. Sneha Banerjee</td><td>MBBS, MS</td><td>10 years</td><td>Oncology</td><td><button class="book-btn">Book</button></td></tr>
+        </tbody>
+      </table>
+      <button onclick="window.location.href='welcome.html'">Back to Home</button>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/appointment.js"></script>
+</body>
+</html>
